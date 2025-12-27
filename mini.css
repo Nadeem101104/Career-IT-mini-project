@@ -1,0 +1,79 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.parent{
+    height: 100vh;
+    
+}
+.header{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   /* background-color: #132440; */
+}
+.logo{
+    width: 15vw;
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.menu{
+    display:flex;
+    gap:30px;
+    font-size:15px;
+    margin-right: 20px;
+    margin-top:60px;
+}
+.menu a{
+    text-decoration: none;
+    color:black;
+    margin-bottom: 20px;
+}
+.menu a:hover{
+    color: rgb(214, 142, 7);
+}
+.main{
+    display: flex;
+    gap:50px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+.course img{
+    width: 25vw;
+    border-radius: 20px;
+
+}
+.course{
+    border: 3px solid grey;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.course a{
+    text-align: center;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.addr{
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+.social i{
+    text-align: space-around;
+    margin-right:20px;
+    color: black;
+}
+.info a{
+    text-decoration: none;
+    color: black;
+}
